@@ -1,4 +1,5 @@
 /* --- Global Styles & Issues --- */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 body {
     /* Issue: Change the default font */
     font-family: serif;
